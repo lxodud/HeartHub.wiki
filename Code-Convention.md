@@ -525,5 +525,5 @@ import URLNavigator
 
 ## 라이센스
 
-본 문서의 출처와 저작권은 [전수열](https://github.com/devxoul)과 [StyleShare](https://stylesha.re/)]에게 있습니다.
+본 문서의 출처와 저작권은 [전수열](https://github.com/devxoul)과 [StyleShare](https://stylesha.re/)에게 있습니다.
 사용자의 상황에 맞게 몇몇 항목의 첨삭 및 수정이 이루어졌습니다.
